@@ -1,0 +1,24 @@
+{
+  "settings.margin_ends.label": "Margen lateral",
+  "settings.margin_ends.description": "Distancia de los bordes de la pantalla a la primera y última pestaña, en píxeles lógicos.",
+
+  "settings.tab_height.label": "Altura de pestaña",
+  "settings.tab_height.description": "Altura de las pestañas inactivas en píxeles lógicos; la activa baja 4 px para tocar la regla.",
+
+  "settings.apps_command.label": "Comando de apps",
+  "settings.apps_command.description": "Comando que se ejecuta al pulsar la pestaña APPS.",
+
+  "settings.show_ticks.label": "Regla con marcas",
+  "settings.show_ticks.description": "Dibuja la fila de marcas bajo la línea horizontal.",
+
+  "tab.apps": "APPS",
+  "tab.window": "VENTANA",
+  "tab.media": "MEDIOS",
+  "tab.notices": "AVISOS",
+
+  "tip.apps": "Abrir aplicaciones",
+  "tip.workspace": "Espacio {name}",
+  "tip.window": "Sin ventana en foco",
+  "tip.media": "Nada sonando",
+  "tip.notices": "Notificaciones"
+}

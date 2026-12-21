@@ -1,0 +1,24 @@
+{
+  "settings.margin_ends.label": "Side margin",
+  "settings.margin_ends.description": "Distance from the screen edges to the first and last tab, in logical pixels.",
+
+  "settings.tab_height.label": "Tab height",
+  "settings.tab_height.description": "Height of the inactive tabs in logical pixels; the active tab drops 4 px to touch the rule.",
+
+  "settings.apps_command.label": "Apps command",
+  "settings.apps_command.description": "Command run when the APPS tab is clicked.",
+
+  "settings.show_ticks.label": "Tick rule",
+  "settings.show_ticks.description": "Draw the row of marks under the horizontal rule.",
+
+  "tab.apps": "APPS",
+  "tab.window": "WINDOW",
+  "tab.media": "MEDIA",
+  "tab.notices": "ALERTS",
+
+  "tip.apps": "Open applications",
+  "tip.workspace": "Workspace {name}",
+  "tip.window": "No focused window",
+  "tip.media": "Nothing playing",
+  "tip.notices": "Notifications"
+}

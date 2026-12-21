@@ -1,0 +1,30 @@
+# ── Umbriel · transición de ventanas estilo NieR:Automata ───────────────────
+#
+# Instalación:
+#   1. cp umbriel/nier-transition.toml ~/.config/umbriel/src/nier-transition.toml
+#   2. cp -r umbriel/shaders/tri-shatter ~/.config/umbriel/src/shaders/
+#   3. Añade "src/nier-transition.toml" AL FINAL de files = [...] en [include]
+#      de ~/.config/umbriel/config.toml (lo último que se incluye es lo que
+#      fija los escalares de animation.windows_in/out).
+#   4. umbriel config validate && umbriel msg config-reload
+#
+# La ruta del shader es relativa al archivo TOML que declara el preset
+# (aquí, src/), por eso "shaders/tri-shatter/…".
+
+[effects.preset.nier-open]
+kind   = "animation"
+shader = "shaders/tri-shatter/open.glsl"
+
+[effects.preset.nier-close]
+kind   = "animation"
+shader = "shaders/tri-shatter/close.glsl"
+
+[animation.windows_in]
+enabled     = true
+duration_ms = 500    # el menú del juego tarda ~600 ms; 500 es lo que usamos
+effect      = "nier-open"
+
+[animation.windows_out]
+enabled     = true
+duration_ms = 500
+effect      = "nier-close"

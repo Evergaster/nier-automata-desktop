@@ -1,0 +1,73 @@
+# ── Noctalia · tema NieR:Automata (YoRHa) ───────────────────────────────────
+#
+# Pega estas tablas al final de ~/.config/noctalia/config.toml o aplica las
+# mismas claves con `noctalia msg config-set` (lo hace install.sh; aquí tienes
+# los valores a mano para copiar/pegar).
+#
+# Requiere:
+#   · noctalia/palettes/yorha.json en ~/.config/noctalia/palettes/
+#   · el plugin noctalia/nier-tabs instalado y activado (evergaster/nier-tabs)
+#   · las fuentes FOT-Rodin Pro DB y FOT-NewCezanne Pro M (fonts/fetch-fonts.py)
+
+[theme]
+source         = "custom"
+custom_palette = "yorha"
+mode           = "light"
+
+[shell]
+font_family = "FOT-NewCezanne Pro M"   # cuerpo de texto del juego (New Cezanne)
+
+[bar]
+order = ["default", "topbar"]
+
+[bar.default]
+enabled = false
+
+[bar.bottombar]
+enabled = false
+
+[bar.topbar]
+enabled            = true
+position           = "top"
+# Alto = 4 (aire) + 46 (pestaña activa) + 2 (regla) + cenefa.
+# La cenefa mide 26 px lógicos con 1920 px de ancho lógico (78 en total) y 22
+# con 1536 (74). Ver `[bar.topbar.monitor.<conector>]` más abajo.
+thickness          = 78
+margin_ends        = 0
+margin_edge        = 0
+padding            = 0
+background_opacity = 1.0
+color              = "on_surface"
+radius             = 0.0
+radius_top_left    = 0.0
+radius_top_right   = 0.0
+radius_bottom_left = 0.0
+radius_bottom_right = 0.0
+concave_edge_corners = false
+border             = "outline_variant"
+border_width       = 0.0
+shadow             = false
+contact_shadow     = false
+compositor_blur    = false
+capsule            = false
+capsule_radius     = 0.0
+reserve_space      = true
+auto_hide          = false
+smart_auto_hide    = false
+font_family        = "FOT-Rodin Pro DB"   # títulos y menú del juego (Rodin Pro)
+font_weight        = 400
+font_scale         = 1.0
+widget_spacing     = 16
+start              = []
+center             = ["nier_tabs"]
+end                = []
+
+# Override de ejemplo: un panel de 1920 px a escala 1.25 mide 1536 lógicos y su
+# cenefa mide 4 px menos → grosor 74. Cambia el nombre por tu conector real
+# (`umbriel outputs`). Quita este bloque si todos tus monitores van a escala 1.
+[bar.topbar.monitor.eDP-1]
+thickness = 74
+
+[widget.nier_tabs]
+type       = "evergaster/nier-tabs:tabs"
+show_ticks = true

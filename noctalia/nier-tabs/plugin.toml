@@ -1,0 +1,54 @@
+# NieR Tabs — barra superior estilo menú de NieR:Automata.
+#
+# Un solo [[widget]]: la tira de pestañas del menú del juego (icono en cuadrado +
+# etiqueta en mayúsculas, pestaña activa invertida que toca la regla, regla con
+# marcas debajo). Cada pestaña es un botón: APPS, los espacios de trabajo del
+# monitor (el activo es la pestaña invertida), VENTANA, MEDIOS, AVISOS y RELOJ.
+
+id           = "evergaster/nier-tabs"
+name         = "NieR Tabs"
+version      = "0.1.0"
+plugin_api   = 54
+author       = "evergaster"
+license      = "MIT"
+icon         = "layout-board"
+description  = "Barra de pestañas estilo NieR:Automata: icono y etiqueta, pestaña activa invertida y regla con marcas."
+tags         = ["bar", "theming"]
+dependencies = []
+
+[[widget]]
+id              = "tabs"
+entry           = "tabs.luau"
+hover_highlight = false
+
+  [[widget.setting]]
+  key             = "margin_ends"
+  type            = "int"
+  label_key       = "settings.margin_ends.label"
+  description_key = "settings.margin_ends.description"
+  default         = 96
+  min             = 0
+  max             = 400
+
+  [[widget.setting]]
+  key             = "tab_height"
+  type            = "int"
+  label_key       = "settings.tab_height.label"
+  description_key = "settings.tab_height.description"
+  default         = 30
+  min             = 16
+  max             = 56
+
+  [[widget.setting]]
+  key             = "apps_command"
+  type            = "string"
+  label_key       = "settings.apps_command.label"
+  description_key = "settings.apps_command.description"
+  default         = "vicinae toggle"
+
+  [[widget.setting]]
+  key             = "show_ticks"
+  type            = "bool"
+  label_key       = "settings.show_ticks.label"
+  description_key = "settings.show_ticks.description"
+  default         = true
